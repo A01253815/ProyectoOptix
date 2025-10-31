@@ -1,0 +1,7 @@
+Name: Subscriber
+Id: g=2f427175e68214bd27f5eafeee5dd7f5
+Type: FolderType
+Children:
+- Name: TankLevel
+  Type: BaseDataVariableType
+  DataType: Int32
